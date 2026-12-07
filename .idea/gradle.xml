@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/Glasmio-main" name="Glasmio">
+                <projects>
+                  <project path="$PROJECT_DIR$/Glasmio-main" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-core" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-glass" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-icons" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-preference" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-scaffold" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/glasmio-ui" />
+                  <project path="$PROJECT_DIR$/Glasmio-main/sample" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/Glasmio-main" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-core" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-glass" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-icons" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-preference" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-scaffold" />
+            <option value="$PROJECT_DIR$/Glasmio-main/glasmio-ui" />
+            <option value="$PROJECT_DIR$/Glasmio-main/sample" />
+            <option value="$PROJECT_DIR$/app" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
